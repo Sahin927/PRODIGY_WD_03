@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #e3f2fd, #fce4ec);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  transition: background 1s ease;
+}
+
+h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #3c3c3c;
+  border-bottom: 3px solid #64b5f6;
+  padding-bottom: 6px;
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #00796b;
+}
+
+.game-container {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-template-rows: repeat(3, 120px);
+  gap: 12px;
+  margin-bottom: 25px;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 20px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+}
+
+.cell {
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 2px solid #b2dfdb;
+  border-radius: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 60px;
+  font-weight: 700;
+  color: #00796b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cell:hover {
+  background: #e0f7fa;
+  transform: scale(1.07);
+  box-shadow: 0 0 12px rgba(0, 150, 136, 0.3);
+}
+
+.status {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  color: #00695c;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+}
+
+.reset-btn, .color-btn {
+  background: linear-gradient(90deg, #a5d6a7, #81d4fa);
+  color: #004d40;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.reset-btn:hover, .color-btn:hover {
+  transform: scale(1.05);
+}
+
+.footer {
+  margin-top: 40px;
+  font-size: 16px;
+  color: #555;
+  opacity: 0.8;
+}
+
+@media (max-width: 500px) {
+  h1 {
+    font-size: 38px;
+  }
+  .game-container {
+    grid-template-columns: repeat(3, 90px);
+    grid-template-rows: repeat(3, 90px);
+  }
+  .cell {
+    width: 90px;
+    height: 90px;
+    font-size: 45px;
+  }
+}
